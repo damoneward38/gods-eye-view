@@ -2,3 +2,5 @@ node_modules
 .history
 *.log
 .pinia*
+docs/media/Users/
+src/data/local_data/telegeography_submarine_cables/telegeography_submarine_cables
